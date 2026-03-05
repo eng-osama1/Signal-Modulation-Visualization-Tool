@@ -1,0 +1,5 @@
+<RCC>
+  <qresource prefix="newPrefix">
+    <file>Amplitude Modulation.png</file>
+  </qresource>
+</RCC>
